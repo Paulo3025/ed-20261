@@ -1,60 +1,39 @@
-#include <stdio.h>
-#include <stdlib.h>
 #include "lista_linear.h"
+#include <stdio.h>
 
 int main() {
-    // 1. Declara o ponteiro para a lista
-    Lista *minha_lista = NULL;
-
-    // 2. Inicializa a lista
-    printf("--- Criando a Lista ---\n");
-    lista_criar(&minha_lista);
-
-    if (lista_esta_vazia(minha_lista)) {
-        printf("Lista criada com sucesso e esta vazia.\n");
+    // Criando a lista de valores inteiros
+    Lista* l = lista_criar();
+    
+    // Verificação inicial de lista vazia
+    if (lista_esta_vazia(l)) {
+        printf("Lista vazia.\n");
     }
 
-    // 3. Testando Inserções
-    printf("\n--- Inserindo Elementos ---\n");
-    lista_inserir(minha_lista, 10);
-    lista_inserir(minha_lista, 20);
-    lista_inserir(minha_lista, 30);
-    lista_inserir(minha_lista, 40);
-    lista_inserir(minha_lista,60);
-    lista_exibir(minha_lista);
+    // Inserção realizada
+    lista_inserir(l, 10);
+    lista_inserir(l, 20);
+    lista_inserir(l, 30);
 
-    // 4. Testando Busca
-    printf("\n--- Buscando Elementos ---\n");
-    int valor_busca = 30;
-    int pos = lista_buscar(minha_lista, valor_busca);
-    if (pos != -1) {
-        printf("O valor %d foi encontrado no indice: %d\n", valor_busca, pos);
-    } else {
-        printf("Valor %d nao encontrado.\n", valor_busca);
+    // Exibição de elementos
+    printf("Elementos na lista: ");
+    lista_exibir(l);
+
+    // Busca de elementos
+    int indice = lista_buscar(l, 20);
+    if (indice != -1) {
+        printf("Elemento 20 encontrado no indice %d.\n", indice);
     }
 
-    // 5. Testando Remoção
-    printf("\n--- Removendo Elementos (20 e 40) ---\n");
-    if (lista_remover(minha_lista, 20)) {
-        printf("Valor 20 removido.\n");
-    }
-    if (lista_remover(minha_lista, 40)) {
-        printf("Valor 40 removido (ultimo elemento).\n");
-    }
-    lista_exibir(minha_lista);
+    // Remoção de elementos
+    lista_remover(l, 20);
 
-    // 6. Testando inserção após remoção
-    printf("\n--- Inserindo valor 50 ---\n");
-    lista_inserir(minha_lista, 50);
-    lista_exibir(minha_lista);
+    // Exibição após a remoção
+    printf("Elementos apos a remocao: ");
+    lista_exibir(l);
 
-    // 7. Destruindo a lista e liberando memória
-    printf("\n--- Destruindo a Lista ---\n");
-    lista_destruir(&minha_lista);
-
-    if (minha_lista == NULL) {
-        printf("Memoria liberada e ponteiro definido como NULL.\n");
-    }
+    // Destruição da lista
+    lista_destruir(l);
 
     return 0;
 }
