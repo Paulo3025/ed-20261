@@ -24,4 +24,4 @@ bool pilha_esta_vazia(PilhaEncadeada* p);
 void pilha_exibir(PilhaEncadeada* p);
 void pilha_destruir(PilhaEncadeada* p);
 
-#endif // PILHA_H
+#endif // Fim  PILHA_H
