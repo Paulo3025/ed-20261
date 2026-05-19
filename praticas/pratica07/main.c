@@ -1,21 +1,39 @@
 #include <stdio.h>
 #include "pilha.h"
 
-int main() {
+int main()
+{
     // 1. Criando a pilha de valores inteiros
     printf("Criando a pilha...\n");
-    PilhaEncadeada* minha_pilha = pilha_criar();
-    
+    PilhaEncadeada *minha_pilha = pilha_criar();
+
     // Verificando se está vazia logo após a criação
-    if (pilha_esta_vazia(minha_pilha)) {
+    if (pilha_esta_vazia(minha_pilha))
+    {
         printf("Confirmacao : A pilha foi criada e esta vazia.\n\n");
     }
 
     // 2. Realizando o empilhamento (Push) de elementos
-    printf("Empilhando os valores: 10, 20 e 30...\n");
+    printf("Empilhando os valores: 1,2,3,4,5,6,7,8,9,10, 20, 30, 40 50, 60, 70, 8-0 90 , 100\n");
+    pilha_empilhar(minha_pilha, 1);
+    pilha_empilhar(minha_pilha, 2);
+    pilha_empilhar(minha_pilha, 3);
+    pilha_empilhar(minha_pilha, 4);
+    pilha_empilhar(minha_pilha, 5);
+    pilha_empilhar(minha_pilha, 6);
+    pilha_empilhar(minha_pilha, 7);
+    pilha_empilhar(minha_pilha, 8);
+    pilha_empilhar(minha_pilha, 9);
     pilha_empilhar(minha_pilha, 10);
     pilha_empilhar(minha_pilha, 20);
     pilha_empilhar(minha_pilha, 30);
+    pilha_empilhar(minha_pilha, 40);
+    pilha_empilhar(minha_pilha, 50);
+    pilha_empilhar(minha_pilha, 60);
+    pilha_empilhar(minha_pilha, 70);
+    pilha_empilhar(minha_pilha, 80);
+    pilha_empilhar(minha_pilha, 90);
+    pilha_empilhar(minha_pilha, 100);
     printf("Elementos empilhados com sucesso!\n\n");
 
     // 3. Exibição dos elementos da pilha

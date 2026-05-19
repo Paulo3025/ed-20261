@@ -40,7 +40,7 @@ void pilha_empilhar(PilhaEncadeada* p, int valor) {
     // Aloca o novo nó interno
     struct no_t* novo_no = (struct no_t*)malloc(sizeof(struct no_t));
     if (novo_no == NULL) {
-        printf("Erro: Falha na alocação de memória!\n");
+        printf("Erro: Falha na alocacao de memória!\n");
         return;
     }
 
@@ -53,7 +53,7 @@ void pilha_empilhar(PilhaEncadeada* p, int valor) {
 // Remove e retorna o elemento do topo (Pop)
 int pilha_desempilhar(PilhaEncadeada* p) {
     if (pilha_esta_vazia(p)) {
-        printf("Erro: Pilha vazia! Não é possível desempilhar.\n");
+        printf("Erro: Pilha vazia! Nao eh possivel desempilhar.\n");
         return -1; // Retorna valor de erro
     }
     struct pilha_t* pilha = (struct pilha_t*)p;
@@ -71,7 +71,7 @@ int pilha_desempilhar(PilhaEncadeada* p) {
 // Apenas espia o valor do topo (Top)
 int pilha_topo(PilhaEncadeada* p) {
     if (pilha_esta_vazia(p)) {
-        printf("Erro: Pilha vazia! Não há topo.\n");
+        printf("Erro: Pilha vazia! Nao hah topo.\n");
         return -1;
     }
     struct pilha_t* pilha = (struct pilha_t*)p;
