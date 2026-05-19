@@ -3,7 +3,7 @@
 
 #include <stdbool.h>
 
-// Definição do tipo Lista (exemplo utilizando um ponteiro para uma estrutura oculta)
+// Definição do tipo Lista 
 typedef struct Lista Lista;
 
 // Protótipos das funções
@@ -15,4 +15,4 @@ void lista_exibir(Lista *l);
 bool lista_esta_vazia(Lista *l);
 void lista_destruir(Lista *l);
 
-#endif // LISTA_H
+#endif // Fim da LISTA_H
