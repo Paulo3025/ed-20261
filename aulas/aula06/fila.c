@@ -4,6 +4,7 @@
 
 Fila *criar()
 {
+
     Fila *fila = (Fila *)malloc(sizeof(Fila));
 
     if (fila == NULL)
@@ -25,7 +26,6 @@ void enfileirar(Fila *fila, int valor)
 
     no->dados = valor;
     no->proximo = NULL;
-   
 
     if (fila_vazia(fila))
     {
@@ -42,7 +42,7 @@ void enfileirar(Fila *fila, int valor)
 void desenfileirar(Fila *fila)
 {
     if (fila_vazia(fila))
-     return;
+        return;
 
     No *no = fila->primeiro;
     fila->primeiro = no->proximo;
@@ -51,7 +51,7 @@ void desenfileirar(Fila *fila)
     if (fila_vazia(fila))
         fila->ultimo = NULL;
 
-free(no);
+    free(no);
 }
 int fila_vazia(Fila *fila)
 {
