@@ -4,7 +4,6 @@
 #include "tabela_hash.h"
 
 //  Estrutura do nó
-   
 
 typedef struct no_t
 {
@@ -14,10 +13,9 @@ typedef struct no_t
 
 } No;
 
- //  Estrutura da tabela hash
- 
+//  Estrutura da tabela hash
 
- struct tabela_hash
+struct tabela_hash
 {
 
     No **tabela;
@@ -25,7 +23,6 @@ typedef struct no_t
 };
 
 // Função hash
-   
 
 int funcao_hash(TabelaHash *t, int valor)
 {
@@ -39,7 +36,6 @@ int funcao_hash(TabelaHash *t, int valor)
 }
 
 // Cria a tabela hash
-   
 
 TabelaHash *tabela_hash_criar(int tamanho)
 {
@@ -102,7 +98,6 @@ void tabela_hash_inserir(TabelaHash *t, int valor)
 }
 
 // Busca elemento
-
 
 int tabela_hash_buscar(TabelaHash *t, int valor)
 {
@@ -173,7 +168,6 @@ void tabela_hash_remover(TabelaHash *t, int valor)
 }
 
 // Verifica se está vazia
-   
 
 int tabela_hash_esta_vazia(TabelaHash *t)
 {
@@ -220,7 +214,7 @@ void tabela_hash_exibir(TabelaHash *t)
     }
 }
 
-//Destrói tabela
+// Destrói tabela
 
 void tabela_hash_destruir(TabelaHash *t)
 {
