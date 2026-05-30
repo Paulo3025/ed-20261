@@ -1,24 +1,24 @@
-include <stdio.h>
-#include "tabela_hash.h"
+#ifndef TABELA_HASH_H
+#define TABELA_HASH_H
 
+typedef struct No
+{
+    int dado;
+    struct No *proximo;
+} No;
 
-int main(){
-TabelaHash *tabela= criar(10);
+typedef struct
+{
+    No **dados;
+    int quantidade;
+    int tamanho;
+} TabelaHash;
 
+TabelaHash *criar(int tamanho);
+void destruir(TabelaHash *tabela_hash);
+void inserir(TabelaHash *tabela_hash, int valor);
+int buscar(TabelaHash *tabela_hash, int valor);
+void remover(TabelaHash *tabela_hash, int valor);
+int tabela_vazia(TabelaHash *tabela_hash);
 
-inserir (tabela,3);
-inserir (tabela,12);
-inserir (tabela,20);
-inserir (tabela,5);
-
-printf("A tabela hash tem %i elementos:\n", tabela->quantidade);
-for(int i =0;i<tabela->tamanho;i++){
-    printf("[%d] -> %i\n", i,tabela->dados[i]);
-
-}
-printf("Procure o valor 12 na tabela hash:\n");
-
-
-
-    return 0;
-}
+#endif
