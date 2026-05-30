@@ -17,7 +17,7 @@ for(int i =0;i<tabela->tamanho;i++){
 
 }
 printf("Procure o valor 12 na tabela hash:\n");
-if
+
 
 
     return 0;

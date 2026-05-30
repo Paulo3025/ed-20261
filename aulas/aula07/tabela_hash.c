@@ -14,7 +14,7 @@ TabelaHash *criar(int tamanho)
     if (tabela == NULL)
         return NULL;
     tabela->dados = (int *)malloc(sizeof(int) * tamanho);
-    memset(tabela->dados, 0, sizeof(No*) * tamanho);
+    memset(tabela->dados, 0, sizeof(No *) * tamanho);
     tabela->quantidade = 0;
     tabela->tamanho = tamanho;
 
@@ -44,7 +44,7 @@ int buscar(TabelaHash *tabela_hash, int valor)
     No *no = tabela_hash->dados[hash];
     while (no != NULL)
 
-        if (no->dado == valor)
+        if (no->dados == valor)
         {
             return hash;
         }
@@ -55,7 +55,6 @@ if (tabela_hash->dados[hash] == valor)
     return hash;
 }
 return -1;
-
 
 void remover(TabelaHash *tabela_hash, int valor)
 {
@@ -73,7 +72,7 @@ void remover(TabelaHash *tabela_hash, int valor)
     No *anterior = tabela_hash->dados[achei];
     while (no != NULL)
     {
-        if (no->dado == valor)
+        if (no->dados == valor)
     }
     anterior == no->proximo;
     return;
